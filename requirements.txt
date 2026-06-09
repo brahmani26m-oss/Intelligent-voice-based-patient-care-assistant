@@ -1,0 +1,14 @@
+pandas==2.2.0
+scikit-learn==1.4.1.post1
+numpy==1.26.4
+PyMuPDF==1.23.26
+spacy==3.7.4
+python-multipart==0.0.9
+streamlit==1.32.0
+streamlit-option-menu==0.3.6
+streamlit-mic-recorder==0.0.8
+SpeechRecognition==3.10.0
+pyttsx3==2.90
+pyaudio==0.2.13
+python-dotenv==1.0.0
+pytest==7.4.0

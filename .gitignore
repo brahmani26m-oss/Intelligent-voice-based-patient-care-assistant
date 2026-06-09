@@ -1,0 +1,22 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files / secrets
+.env
+.env.*
+
+# Local SQLite database
+patients.db
+
+# Streamlit temporary files
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*~

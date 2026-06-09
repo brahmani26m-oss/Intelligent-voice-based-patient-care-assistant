@@ -1,0 +1,636 @@
+Symptoms,Disease
+fever cough sore throat muscle ache chills fatigue,Flu
+fever cough sore throat muscle ache chills fatigue,Flu
+fever cough sore throat muscle ache chills fatigue,Flu
+fever cough sore throat muscle ache chills fatigue,Flu
+fever cough sore throat muscle ache chills fatigue,Flu
+high fever body ache cough fatigue chills weakness,Influenza
+high fever body ache cough fatigue chills weakness,Influenza
+high fever body ache cough fatigue chills weakness,Influenza
+high fever body ache cough fatigue chills weakness,Influenza
+high fever body ache cough fatigue chills weakness,Influenza
+runny nose sneezing sore throat mild cough congestion,Common Cold
+runny nose sneezing sore throat mild cough congestion,Common Cold
+runny nose sneezing sore throat mild cough congestion,Common Cold
+runny nose sneezing sore throat mild cough congestion,Common Cold
+runny nose sneezing sore throat mild cough congestion,Common Cold
+fever dry cough loss of smell loss of taste difficulty breathing,COVID-19
+fever dry cough loss of smell loss of taste difficulty breathing,COVID-19
+fever dry cough loss of smell loss of taste difficulty breathing,COVID-19
+fever dry cough loss of smell loss of taste difficulty breathing,COVID-19
+fever dry cough loss of smell loss of taste difficulty breathing,COVID-19
+high fever severe headache joint pain rash bleeding gums,Dengue
+high fever severe headache joint pain rash bleeding gums,Dengue
+high fever severe headache joint pain rash bleeding gums,Dengue
+high fever severe headache joint pain rash bleeding gums,Dengue
+high fever severe headache joint pain rash bleeding gums,Dengue
+fever sweating chills headache nausea vomiting,Malaria
+fever sweating chills headache nausea vomiting,Malaria
+fever sweating chills headache nausea vomiting,Malaria
+fever sweating chills headache nausea vomiting,Malaria
+fever sweating chills headache nausea vomiting,Malaria
+prolonged fever headache stomach pain diarrhea loss of appetite,Typhoid
+prolonged fever headache stomach pain diarrhea loss of appetite,Typhoid
+prolonged fever headache stomach pain diarrhea loss of appetite,Typhoid
+prolonged fever headache stomach pain diarrhea loss of appetite,Typhoid
+prolonged fever headache stomach pain diarrhea loss of appetite,Typhoid
+itchy rash fever tiredness body aches,Chickenpox
+itchy rash fever tiredness body aches,Chickenpox
+itchy rash fever tiredness body aches,Chickenpox
+itchy rash fever tiredness body aches,Chickenpox
+itchy rash fever tiredness body aches,Chickenpox
+fever red rash cough runny nose light sensitivity,Measles
+fever red rash cough runny nose light sensitivity,Measles
+fever red rash cough runny nose light sensitivity,Measles
+fever red rash cough runny nose light sensitivity,Measles
+fever red rash cough runny nose light sensitivity,Measles
+swollen cheeks fever headache earache muscle pain,Mumps
+swollen cheeks fever headache earache muscle pain,Mumps
+swollen cheeks fever headache earache muscle pain,Mumps
+swollen cheeks fever headache earache muscle pain,Mumps
+swollen cheeks fever headache earache muscle pain,Mumps
+sore throat red rash fever swollen glands,Scarlet Fever
+sore throat red rash fever swollen glands,Scarlet Fever
+sore throat red rash fever swollen glands,Scarlet Fever
+sore throat red rash fever swollen glands,Scarlet Fever
+sore throat red rash fever swollen glands,Scarlet Fever
+chest pain fever productive cough shortness of breath,Pneumonia
+chest pain fever productive cough shortness of breath,Pneumonia
+chest pain fever productive cough shortness of breath,Pneumonia
+chest pain fever productive cough shortness of breath,Pneumonia
+chest pain fever productive cough shortness of breath,Pneumonia
+cough mucus chest discomfort wheezing fatigue,Bronchitis
+cough mucus chest discomfort wheezing fatigue,Bronchitis
+cough mucus chest discomfort wheezing fatigue,Bronchitis
+cough mucus chest discomfort wheezing fatigue,Bronchitis
+cough mucus chest discomfort wheezing fatigue,Bronchitis
+wheezing chest tightness shortness of breath coughing,Asthma
+wheezing chest tightness shortness of breath coughing,Asthma
+wheezing chest tightness shortness of breath coughing,Asthma
+wheezing chest tightness shortness of breath coughing,Asthma
+wheezing chest tightness shortness of breath coughing,Asthma
+chronic cough sputum shortness of breath wheezing,COPD
+chronic cough sputum shortness of breath wheezing,COPD
+chronic cough sputum shortness of breath wheezing,COPD
+chronic cough sputum shortness of breath wheezing,COPD
+chronic cough sputum shortness of breath wheezing,COPD
+persistent cough night sweats fever weight loss,Tuberculosis
+persistent cough night sweats fever weight loss,Tuberculosis
+persistent cough night sweats fever weight loss,Tuberculosis
+persistent cough night sweats fever weight loss,Tuberculosis
+persistent cough night sweats fever weight loss,Tuberculosis
+facial pain nasal congestion headache postnasal drip,Sinusitis
+facial pain nasal congestion headache postnasal drip,Sinusitis
+facial pain nasal congestion headache postnasal drip,Sinusitis
+facial pain nasal congestion headache postnasal drip,Sinusitis
+facial pain nasal congestion headache postnasal drip,Sinusitis
+severe sore throat difficulty swallowing fever swollen glands,Pharyngitis
+severe sore throat difficulty swallowing fever swollen glands,Pharyngitis
+severe sore throat difficulty swallowing fever swollen glands,Pharyngitis
+severe sore throat difficulty swallowing fever swollen glands,Pharyngitis
+severe sore throat difficulty swallowing fever swollen glands,Pharyngitis
+hoarse voice throat pain cough difficulty speaking,Laryngitis
+hoarse voice throat pain cough difficulty speaking,Laryngitis
+hoarse voice throat pain cough difficulty speaking,Laryngitis
+hoarse voice throat pain cough difficulty speaking,Laryngitis
+hoarse voice throat pain cough difficulty speaking,Laryngitis
+sudden sore throat fever headache swollen lymph nodes,Strep Throat
+sudden sore throat fever headache swollen lymph nodes,Strep Throat
+sudden sore throat fever headache swollen lymph nodes,Strep Throat
+sudden sore throat fever headache swollen lymph nodes,Strep Throat
+sudden sore throat fever headache swollen lymph nodes,Strep Throat
+severe sore throat fever difficulty swallowing ear pain,Tonsillitis
+severe sore throat fever difficulty swallowing ear pain,Tonsillitis
+severe sore throat fever difficulty swallowing ear pain,Tonsillitis
+severe sore throat fever difficulty swallowing ear pain,Tonsillitis
+severe sore throat fever difficulty swallowing ear pain,Tonsillitis
+nausea vomiting diarrhea abdominal cramps fever,Gastroenteritis
+nausea vomiting diarrhea abdominal cramps fever,Gastroenteritis
+nausea vomiting diarrhea abdominal cramps fever,Gastroenteritis
+nausea vomiting diarrhea abdominal cramps fever,Gastroenteritis
+nausea vomiting diarrhea abdominal cramps fever,Gastroenteritis
+vomiting diarrhea abdominal pain fever chills,Food Poisoning
+vomiting diarrhea abdominal pain fever chills,Food Poisoning
+vomiting diarrhea abdominal pain fever chills,Food Poisoning
+vomiting diarrhea abdominal pain fever chills,Food Poisoning
+vomiting diarrhea abdominal pain fever chills,Food Poisoning
+abdominal pain diarrhea blood in stool urgency,Ulcerative Colitis
+abdominal pain diarrhea blood in stool urgency,Ulcerative Colitis
+abdominal pain diarrhea blood in stool urgency,Ulcerative Colitis
+abdominal pain diarrhea blood in stool urgency,Ulcerative Colitis
+abdominal pain diarrhea blood in stool urgency,Ulcerative Colitis
+abdominal cramps diarrhea fatigue weight loss,Crohn's Disease
+abdominal cramps diarrhea fatigue weight loss,Crohn's Disease
+abdominal cramps diarrhea fatigue weight loss,Crohn's Disease
+abdominal cramps diarrhea fatigue weight loss,Crohn's Disease
+abdominal cramps diarrhea fatigue weight loss,Crohn's Disease
+abdominal pain bloating constipation diarrhea relief after bowel movement,Irritable Bowel Syndrome
+abdominal pain bloating constipation diarrhea relief after bowel movement,Irritable Bowel Syndrome
+abdominal pain bloating constipation diarrhea relief after bowel movement,Irritable Bowel Syndrome
+abdominal pain bloating constipation diarrhea relief after bowel movement,Irritable Bowel Syndrome
+abdominal pain bloating constipation diarrhea relief after bowel movement,Irritable Bowel Syndrome
+stomach pain nausea bloating indigestion heartburn,Gastritis
+stomach pain nausea bloating indigestion heartburn,Gastritis
+stomach pain nausea bloating indigestion heartburn,Gastritis
+stomach pain nausea bloating indigestion heartburn,Gastritis
+stomach pain nausea bloating indigestion heartburn,Gastritis
+burning stomach pain nausea bloating vomiting,Peptic Ulcer
+burning stomach pain nausea bloating vomiting,Peptic Ulcer
+burning stomach pain nausea bloating vomiting,Peptic Ulcer
+burning stomach pain nausea bloating vomiting,Peptic Ulcer
+burning stomach pain nausea bloating vomiting,Peptic Ulcer
+fever fatigue nausea abdominal discomfort jaundice,Hepatitis A
+fever fatigue nausea abdominal discomfort jaundice,Hepatitis A
+fever fatigue nausea abdominal discomfort jaundice,Hepatitis A
+fever fatigue nausea abdominal discomfort jaundice,Hepatitis A
+fever fatigue nausea abdominal discomfort jaundice,Hepatitis A
+fatigue abdominal pain dark urine jaundice nausea,Hepatitis B
+fatigue abdominal pain dark urine jaundice nausea,Hepatitis B
+fatigue abdominal pain dark urine jaundice nausea,Hepatitis B
+fatigue abdominal pain dark urine jaundice nausea,Hepatitis B
+fatigue abdominal pain dark urine jaundice nausea,Hepatitis B
+fatigue jaundice joint pain abdominal discomfort nausea,Hepatitis C
+fatigue jaundice joint pain abdominal discomfort nausea,Hepatitis C
+fatigue jaundice joint pain abdominal discomfort nausea,Hepatitis C
+fatigue jaundice joint pain abdominal discomfort nausea,Hepatitis C
+fatigue jaundice joint pain abdominal discomfort nausea,Hepatitis C
+fatigue jaundice abdominal swelling confusion easy bruising,Cirrhosis
+fatigue jaundice abdominal swelling confusion easy bruising,Cirrhosis
+fatigue jaundice abdominal swelling confusion easy bruising,Cirrhosis
+fatigue jaundice abdominal swelling confusion easy bruising,Cirrhosis
+fatigue jaundice abdominal swelling confusion easy bruising,Cirrhosis
+upper abdominal pain nausea vomiting back pain,Gallstones
+upper abdominal pain nausea vomiting back pain,Gallstones
+upper abdominal pain nausea vomiting back pain,Gallstones
+upper abdominal pain nausea vomiting back pain,Gallstones
+upper abdominal pain nausea vomiting back pain,Gallstones
+severe abdominal pain nausea vomiting fever,Pancreatitis
+severe abdominal pain nausea vomiting fever,Pancreatitis
+severe abdominal pain nausea vomiting fever,Pancreatitis
+severe abdominal pain nausea vomiting fever,Pancreatitis
+severe abdominal pain nausea vomiting fever,Pancreatitis
+excessive thirst frequent urination fatigue weight loss,Type 1 Diabetes
+excessive thirst frequent urination fatigue weight loss,Type 1 Diabetes
+excessive thirst frequent urination fatigue weight loss,Type 1 Diabetes
+excessive thirst frequent urination fatigue weight loss,Type 1 Diabetes
+excessive thirst frequent urination fatigue weight loss,Type 1 Diabetes
+increased hunger thirst frequent urination blurry vision fatigue,Type 2 Diabetes
+increased hunger thirst frequent urination blurry vision fatigue,Type 2 Diabetes
+increased hunger thirst frequent urination blurry vision fatigue,Type 2 Diabetes
+increased hunger thirst frequent urination blurry vision fatigue,Type 2 Diabetes
+increased hunger thirst frequent urination blurry vision fatigue,Type 2 Diabetes
+weight loss rapid heartbeat tremors heat intolerance,Hyperthyroidism
+weight loss rapid heartbeat tremors heat intolerance,Hyperthyroidism
+weight loss rapid heartbeat tremors heat intolerance,Hyperthyroidism
+weight loss rapid heartbeat tremors heat intolerance,Hyperthyroidism
+weight loss rapid heartbeat tremors heat intolerance,Hyperthyroidism
+fatigue weight gain cold intolerance dry skin hair loss,Hypothyroidism
+fatigue weight gain cold intolerance dry skin hair loss,Hypothyroidism
+fatigue weight gain cold intolerance dry skin hair loss,Hypothyroidism
+fatigue weight gain cold intolerance dry skin hair loss,Hypothyroidism
+fatigue weight gain cold intolerance dry skin hair loss,Hypothyroidism
+diarrhea bloating abdominal pain weight loss fatigue,Celiac Disease
+diarrhea bloating abdominal pain weight loss fatigue,Celiac Disease
+diarrhea bloating abdominal pain weight loss fatigue,Celiac Disease
+diarrhea bloating abdominal pain weight loss fatigue,Celiac Disease
+diarrhea bloating abdominal pain weight loss fatigue,Celiac Disease
+fatigue pale skin shortness of breath dizziness,Anemia
+fatigue pale skin shortness of breath dizziness,Anemia
+fatigue pale skin shortness of breath dizziness,Anemia
+fatigue pale skin shortness of breath dizziness,Anemia
+fatigue pale skin shortness of breath dizziness,Anemia
+pain crises fatigue jaundice swelling anemia,Sickle Cell Disease
+pain crises fatigue jaundice swelling anemia,Sickle Cell Disease
+pain crises fatigue jaundice swelling anemia,Sickle Cell Disease
+pain crises fatigue jaundice swelling anemia,Sickle Cell Disease
+pain crises fatigue jaundice swelling anemia,Sickle Cell Disease
+fatigue fever frequent infections easy bruising weight loss,Leukemia
+fatigue fever frequent infections easy bruising weight loss,Leukemia
+fatigue fever frequent infections easy bruising weight loss,Leukemia
+fatigue fever frequent infections easy bruising weight loss,Leukemia
+fatigue fever frequent infections easy bruising weight loss,Leukemia
+swollen lymph nodes fever night sweats weight loss itching,Lymphoma
+swollen lymph nodes fever night sweats weight loss itching,Lymphoma
+swollen lymph nodes fever night sweats weight loss itching,Lymphoma
+swollen lymph nodes fever night sweats weight loss itching,Lymphoma
+swollen lymph nodes fever night sweats weight loss itching,Lymphoma
+numbness weakness vision problems balance issues,Multiple Sclerosis
+numbness weakness vision problems balance issues,Multiple Sclerosis
+numbness weakness vision problems balance issues,Multiple Sclerosis
+numbness weakness vision problems balance issues,Multiple Sclerosis
+numbness weakness vision problems balance issues,Multiple Sclerosis
+tremors stiffness slow movement balance problems,Parkinson's Disease
+tremors stiffness slow movement balance problems,Parkinson's Disease
+tremors stiffness slow movement balance problems,Parkinson's Disease
+tremors stiffness slow movement balance problems,Parkinson's Disease
+tremors stiffness slow movement balance problems,Parkinson's Disease
+memory loss confusion difficulty completing tasks,Alzheimer's Disease
+memory loss confusion difficulty completing tasks,Alzheimer's Disease
+memory loss confusion difficulty completing tasks,Alzheimer's Disease
+memory loss confusion difficulty completing tasks,Alzheimer's Disease
+memory loss confusion difficulty completing tasks,Alzheimer's Disease
+seizures confusion staring temporary confusion muscle spasms,Epilepsy
+seizures confusion staring temporary confusion muscle spasms,Epilepsy
+seizures confusion staring temporary confusion muscle spasms,Epilepsy
+seizures confusion staring temporary confusion muscle spasms,Epilepsy
+seizures confusion staring temporary confusion muscle spasms,Epilepsy
+throbbing headache nausea light sensitivity visual aura,Migraine
+throbbing headache nausea light sensitivity visual aura,Migraine
+throbbing headache nausea light sensitivity visual aura,Migraine
+throbbing headache nausea light sensitivity visual aura,Migraine
+throbbing headache nausea light sensitivity visual aura,Migraine
+severe one-sided headache eye redness tearing,Cluster Headache
+severe one-sided headache eye redness tearing,Cluster Headache
+severe one-sided headache eye redness tearing,Cluster Headache
+severe one-sided headache eye redness tearing,Cluster Headache
+severe one-sided headache eye redness tearing,Cluster Headache
+bandlike headache neck stiffness scalp tenderness,Tension Headache
+bandlike headache neck stiffness scalp tenderness,Tension Headache
+bandlike headache neck stiffness scalp tenderness,Tension Headache
+bandlike headache neck stiffness scalp tenderness,Tension Headache
+bandlike headache neck stiffness scalp tenderness,Tension Headache
+sudden numbness weakness confusion trouble speaking dizziness,Stroke
+sudden numbness weakness confusion trouble speaking dizziness,Stroke
+sudden numbness weakness confusion trouble speaking dizziness,Stroke
+sudden numbness weakness confusion trouble speaking dizziness,Stroke
+sudden numbness weakness confusion trouble speaking dizziness,Stroke
+chest pain shortness of breath sweating nausea jaw pain,Heart Attack
+chest pain shortness of breath sweating nausea jaw pain,Heart Attack
+chest pain shortness of breath sweating nausea jaw pain,Heart Attack
+chest pain shortness of breath sweating nausea jaw pain,Heart Attack
+chest pain shortness of breath sweating nausea jaw pain,Heart Attack
+chest pressure shortness of breath fatigue dizziness,Angina
+chest pressure shortness of breath fatigue dizziness,Angina
+chest pressure shortness of breath fatigue dizziness,Angina
+chest pressure shortness of breath fatigue dizziness,Angina
+chest pressure shortness of breath fatigue dizziness,Angina
+palpitations dizziness fainting chest discomfort fatigue,Arrhythmia
+palpitations dizziness fainting chest discomfort fatigue,Arrhythmia
+palpitations dizziness fainting chest discomfort fatigue,Arrhythmia
+palpitations dizziness fainting chest discomfort fatigue,Arrhythmia
+palpitations dizziness fainting chest discomfort fatigue,Arrhythmia
+headache nosebleeds dizziness blurred vision fatigue,Hypertension
+headache nosebleeds dizziness blurred vision fatigue,Hypertension
+headache nosebleeds dizziness blurred vision fatigue,Hypertension
+headache nosebleeds dizziness blurred vision fatigue,Hypertension
+headache nosebleeds dizziness blurred vision fatigue,Hypertension
+dizziness fainting blurred vision nausea cold pale skin,Hypotension
+dizziness fainting blurred vision nausea cold pale skin,Hypotension
+dizziness fainting blurred vision nausea cold pale skin,Hypotension
+dizziness fainting blurred vision nausea cold pale skin,Hypotension
+dizziness fainting blurred vision nausea cold pale skin,Hypotension
+shortness of breath fatigue swollen ankles coughing,Heart Failure
+shortness of breath fatigue swollen ankles coughing,Heart Failure
+shortness of breath fatigue swollen ankles coughing,Heart Failure
+shortness of breath fatigue swollen ankles coughing,Heart Failure
+shortness of breath fatigue swollen ankles coughing,Heart Failure
+leg pain cramping numbness cold feet,Peripheral Artery Disease
+leg pain cramping numbness cold feet,Peripheral Artery Disease
+leg pain cramping numbness cold feet,Peripheral Artery Disease
+leg pain cramping numbness cold feet,Peripheral Artery Disease
+leg pain cramping numbness cold feet,Peripheral Artery Disease
+leg pain swelling redness warmth tenderness,Deep Vein Thrombosis
+leg pain swelling redness warmth tenderness,Deep Vein Thrombosis
+leg pain swelling redness warmth tenderness,Deep Vein Thrombosis
+leg pain swelling redness warmth tenderness,Deep Vein Thrombosis
+leg pain swelling redness warmth tenderness,Deep Vein Thrombosis
+aching heavy legs swelling visible veins itching,Varicose Veins
+aching heavy legs swelling visible veins itching,Varicose Veins
+aching heavy legs swelling visible veins itching,Varicose Veins
+aching heavy legs swelling visible veins itching,Varicose Veins
+aching heavy legs swelling visible veins itching,Varicose Veins
+joint pain stiffness swelling decreased mobility,Rheumatoid Arthritis
+joint pain stiffness swelling decreased mobility,Rheumatoid Arthritis
+joint pain stiffness swelling decreased mobility,Rheumatoid Arthritis
+joint pain stiffness swelling decreased mobility,Rheumatoid Arthritis
+joint pain stiffness swelling decreased mobility,Rheumatoid Arthritis
+joint pain stiffness swelling worsens with use,Osteoarthritis
+joint pain stiffness swelling worsens with use,Osteoarthritis
+joint pain stiffness swelling worsens with use,Osteoarthritis
+joint pain stiffness swelling worsens with use,Osteoarthritis
+joint pain stiffness swelling worsens with use,Osteoarthritis
+sudden severe joint pain redness swelling tenderness,Gout
+sudden severe joint pain redness swelling tenderness,Gout
+sudden severe joint pain redness swelling tenderness,Gout
+sudden severe joint pain redness swelling tenderness,Gout
+sudden severe joint pain redness swelling tenderness,Gout
+fatigue joint pain rash fever sensitivity to sun,Lupus
+fatigue joint pain rash fever sensitivity to sun,Lupus
+fatigue joint pain rash fever sensitivity to sun,Lupus
+fatigue joint pain rash fever sensitivity to sun,Lupus
+fatigue joint pain rash fever sensitivity to sun,Lupus
+widespread pain fatigue sleep problems memory issues,Fibromyalgia
+widespread pain fatigue sleep problems memory issues,Fibromyalgia
+widespread pain fatigue sleep problems memory issues,Fibromyalgia
+widespread pain fatigue sleep problems memory issues,Fibromyalgia
+widespread pain fatigue sleep problems memory issues,Fibromyalgia
+bone pain fractures loss of height stooped posture,Osteoporosis
+bone pain fractures loss of height stooped posture,Osteoporosis
+bone pain fractures loss of height stooped posture,Osteoporosis
+bone pain fractures loss of height stooped posture,Osteoporosis
+bone pain fractures loss of height stooped posture,Osteoporosis
+uneven shoulders back pain leaning to one side,Scoliosis
+uneven shoulders back pain leaning to one side,Scoliosis
+uneven shoulders back pain leaning to one side,Scoliosis
+uneven shoulders back pain leaning to one side,Scoliosis
+uneven shoulders back pain leaning to one side,Scoliosis
+leg pain burning tingling weakness lower back pain,Sciatica
+leg pain burning tingling weakness lower back pain,Sciatica
+leg pain burning tingling weakness lower back pain,Sciatica
+leg pain burning tingling weakness lower back pain,Sciatica
+leg pain burning tingling weakness lower back pain,Sciatica
+hand numbness tingling wrist pain weakness,Carpal Tunnel Syndrome
+hand numbness tingling wrist pain weakness,Carpal Tunnel Syndrome
+hand numbness tingling wrist pain weakness,Carpal Tunnel Syndrome
+hand numbness tingling wrist pain weakness,Carpal Tunnel Syndrome
+hand numbness tingling wrist pain weakness,Carpal Tunnel Syndrome
+tendon pain swelling tenderness with movement,Tendinitis
+tendon pain swelling tenderness with movement,Tendinitis
+tendon pain swelling tenderness with movement,Tendinitis
+tendon pain swelling tenderness with movement,Tendinitis
+tendon pain swelling tenderness with movement,Tendinitis
+joint pain swelling tenderness limited motion,Bursitis
+joint pain swelling tenderness limited motion,Bursitis
+joint pain swelling tenderness limited motion,Bursitis
+joint pain swelling tenderness limited motion,Bursitis
+joint pain swelling tenderness limited motion,Bursitis
+itchy red rash dry skin inflammation blisters,Eczema
+itchy red rash dry skin inflammation blisters,Eczema
+itchy red rash dry skin inflammation blisters,Eczema
+itchy red rash dry skin inflammation blisters,Eczema
+itchy red rash dry skin inflammation blisters,Eczema
+scaly red plaques itchy dry skin joint pain,Psoriasis
+scaly red plaques itchy dry skin joint pain,Psoriasis
+scaly red plaques itchy dry skin joint pain,Psoriasis
+scaly red plaques itchy dry skin joint pain,Psoriasis
+scaly red plaques itchy dry skin joint pain,Psoriasis
+pimples blackheads whiteheads oily skin inflammation,Acne
+pimples blackheads whiteheads oily skin inflammation,Acne
+pimples blackheads whiteheads oily skin inflammation,Acne
+pimples blackheads whiteheads oily skin inflammation,Acne
+pimples blackheads whiteheads oily skin inflammation,Acne
+facial redness flushing bumps visible blood vessels,Rosacea
+facial redness flushing bumps visible blood vessels,Rosacea
+facial redness flushing bumps visible blood vessels,Rosacea
+facial redness flushing bumps visible blood vessels,Rosacea
+facial redness flushing bumps visible blood vessels,Rosacea
+itchy rash redness swelling scaling blisters,Dermatitis
+itchy rash redness swelling scaling blisters,Dermatitis
+itchy rash redness swelling scaling blisters,Dermatitis
+itchy rash redness swelling scaling blisters,Dermatitis
+itchy rash redness swelling scaling blisters,Dermatitis
+painful blistering rash burning tingling fever,Shingles
+painful blistering rash burning tingling fever,Shingles
+painful blistering rash burning tingling fever,Shingles
+painful blistering rash burning tingling fever,Shingles
+painful blistering rash burning tingling fever,Shingles
+red swollen painful skin fever chills,Cellulitis
+red swollen painful skin fever chills,Cellulitis
+red swollen painful skin fever chills,Cellulitis
+red swollen painful skin fever chills,Cellulitis
+red swollen painful skin fever chills,Cellulitis
+fever rash joint pain fatigue headache muscle aches,Lyme Disease
+fever rash joint pain fatigue headache muscle aches,Lyme Disease
+fever rash joint pain fatigue headache muscle aches,Lyme Disease
+fever rash joint pain fatigue headache muscle aches,Lyme Disease
+fever rash joint pain fatigue headache muscle aches,Lyme Disease
+fever weight loss night sweats swollen glands infections,HIV/AIDS
+fever weight loss night sweats swollen glands infections,HIV/AIDS
+fever weight loss night sweats swollen glands infections,HIV/AIDS
+fever weight loss night sweats swollen glands infections,HIV/AIDS
+fever weight loss night sweats swollen glands infections,HIV/AIDS
+headache fever stiff neck sensitivity to light confusion,Meningitis
+headache fever stiff neck sensitivity to light confusion,Meningitis
+headache fever stiff neck sensitivity to light confusion,Meningitis
+headache fever stiff neck sensitivity to light confusion,Meningitis
+headache fever stiff neck sensitivity to light confusion,Meningitis
+fever headache confusion seizures weakness,Encephalitis
+fever headache confusion seizures weakness,Encephalitis
+fever headache confusion seizures weakness,Encephalitis
+fever headache confusion seizures weakness,Encephalitis
+fever headache confusion seizures weakness,Encephalitis
+high fever rapid heartbeat confusion shortness of breath,Sepsis
+high fever rapid heartbeat confusion shortness of breath,Sepsis
+high fever rapid heartbeat confusion shortness of breath,Sepsis
+high fever rapid heartbeat confusion shortness of breath,Sepsis
+high fever rapid heartbeat confusion shortness of breath,Sepsis
+hives swelling difficulty breathing low blood pressure,Anaphylaxis
+hives swelling difficulty breathing low blood pressure,Anaphylaxis
+hives swelling difficulty breathing low blood pressure,Anaphylaxis
+hives swelling difficulty breathing low blood pressure,Anaphylaxis
+hives swelling difficulty breathing low blood pressure,Anaphylaxis
+sneezing itchy eyes nasal congestion runny nose,Allergic Rhinitis
+sneezing itchy eyes nasal congestion runny nose,Allergic Rhinitis
+sneezing itchy eyes nasal congestion runny nose,Allergic Rhinitis
+sneezing itchy eyes nasal congestion runny nose,Allergic Rhinitis
+sneezing itchy eyes nasal congestion runny nose,Allergic Rhinitis
+snoring daytime sleepiness morning headache choking,Sleep Apnea
+snoring daytime sleepiness morning headache choking,Sleep Apnea
+snoring daytime sleepiness morning headache choking,Sleep Apnea
+snoring daytime sleepiness morning headache choking,Sleep Apnea
+snoring daytime sleepiness morning headache choking,Sleep Apnea
+fatigue unrefreshing sleep concentration issues muscle pain,Chronic Fatigue Syndrome
+fatigue unrefreshing sleep concentration issues muscle pain,Chronic Fatigue Syndrome
+fatigue unrefreshing sleep concentration issues muscle pain,Chronic Fatigue Syndrome
+fatigue unrefreshing sleep concentration issues muscle pain,Chronic Fatigue Syndrome
+fatigue unrefreshing sleep concentration issues muscle pain,Chronic Fatigue Syndrome
+sudden chest pain shortness of breath rapid breathing,Pneumothorax
+sudden chest pain shortness of breath rapid breathing,Pneumothorax
+sudden chest pain shortness of breath rapid breathing,Pneumothorax
+sudden chest pain shortness of breath rapid breathing,Pneumothorax
+sudden chest pain shortness of breath rapid breathing,Pneumothorax
+sudden shortness of breath chest pain cough blood,Pulmonary Embolism
+sudden shortness of breath chest pain cough blood,Pulmonary Embolism
+sudden shortness of breath chest pain cough blood,Pulmonary Embolism
+sudden shortness of breath chest pain cough blood,Pulmonary Embolism
+sudden shortness of breath chest pain cough blood,Pulmonary Embolism
+severe flank pain blood in urine nausea vomiting,Kidney Stones
+severe flank pain blood in urine nausea vomiting,Kidney Stones
+severe flank pain blood in urine nausea vomiting,Kidney Stones
+severe flank pain blood in urine nausea vomiting,Kidney Stones
+severe flank pain blood in urine nausea vomiting,Kidney Stones
+burning urination frequent urge lower abdominal pain,Urinary Tract Infection
+burning urination frequent urge lower abdominal pain,Urinary Tract Infection
+burning urination frequent urge lower abdominal pain,Urinary Tract Infection
+burning urination frequent urge lower abdominal pain,Urinary Tract Infection
+burning urination frequent urge lower abdominal pain,Urinary Tract Infection
+pelvic pain urinary difficulty fever chills,Prostatitis
+pelvic pain urinary difficulty fever chills,Prostatitis
+pelvic pain urinary difficulty fever chills,Prostatitis
+pelvic pain urinary difficulty fever chills,Prostatitis
+pelvic pain urinary difficulty fever chills,Prostatitis
+pelvic pain painful periods heavy bleeding fatigue,Endometriosis
+pelvic pain painful periods heavy bleeding fatigue,Endometriosis
+pelvic pain painful periods heavy bleeding fatigue,Endometriosis
+pelvic pain painful periods heavy bleeding fatigue,Endometriosis
+pelvic pain painful periods heavy bleeding fatigue,Endometriosis
+irregular periods weight gain acne excess hair growth,Polycystic Ovary Syndrome
+irregular periods weight gain acne excess hair growth,Polycystic Ovary Syndrome
+irregular periods weight gain acne excess hair growth,Polycystic Ovary Syndrome
+irregular periods weight gain acne excess hair growth,Polycystic Ovary Syndrome
+irregular periods weight gain acne excess hair growth,Polycystic Ovary Syndrome
+breast pain swelling redness fever chills,Mastitis
+breast pain swelling redness fever chills,Mastitis
+breast pain swelling redness fever chills,Mastitis
+breast pain swelling redness fever chills,Mastitis
+breast pain swelling redness fever chills,Mastitis
+facial droop weakness drooling inability to close eye,Bell's Palsy
+facial droop weakness drooling inability to close eye,Bell's Palsy
+facial droop weakness drooling inability to close eye,Bell's Palsy
+facial droop weakness drooling inability to close eye,Bell's Palsy
+facial droop weakness drooling inability to close eye,Bell's Palsy
+spinning sensation nausea imbalance difficulty walking,Vertigo
+spinning sensation nausea imbalance difficulty walking,Vertigo
+spinning sensation nausea imbalance difficulty walking,Vertigo
+spinning sensation nausea imbalance difficulty walking,Vertigo
+spinning sensation nausea imbalance difficulty walking,Vertigo
+ear pain fever hearing difficulty fluid drainage,Otitis Media
+ear pain fever hearing difficulty fluid drainage,Otitis Media
+ear pain fever hearing difficulty fluid drainage,Otitis Media
+ear pain fever hearing difficulty fluid drainage,Otitis Media
+ear pain fever hearing difficulty fluid drainage,Otitis Media
+red itchy eyes discharge tearing burning sensation,Conjunctivitis
+red itchy eyes discharge tearing burning sensation,Conjunctivitis
+red itchy eyes discharge tearing burning sensation,Conjunctivitis
+red itchy eyes discharge tearing burning sensation,Conjunctivitis
+red itchy eyes discharge tearing burning sensation,Conjunctivitis
+eye pain blurred vision halos headache nausea,Glaucoma
+eye pain blurred vision halos headache nausea,Glaucoma
+eye pain blurred vision halos headache nausea,Glaucoma
+eye pain blurred vision halos headache nausea,Glaucoma
+eye pain blurred vision halos headache nausea,Glaucoma
+cloudy vision sensitivity to glare poor night vision,Cataract
+cloudy vision sensitivity to glare poor night vision,Cataract
+cloudy vision sensitivity to glare poor night vision,Cataract
+cloudy vision sensitivity to glare poor night vision,Cataract
+cloudy vision sensitivity to glare poor night vision,Cataract
+central vision loss blurry distorted vision spots,Macular Degeneration
+central vision loss blurry distorted vision spots,Macular Degeneration
+central vision loss blurry distorted vision spots,Macular Degeneration
+central vision loss blurry distorted vision spots,Macular Degeneration
+central vision loss blurry distorted vision spots,Macular Degeneration
+muffled sounds trouble understanding speech ringing,Hearing Loss
+muffled sounds trouble understanding speech ringing,Hearing Loss
+muffled sounds trouble understanding speech ringing,Hearing Loss
+muffled sounds trouble understanding speech ringing,Hearing Loss
+muffled sounds trouble understanding speech ringing,Hearing Loss
+ringing buzzing ear noise hearing difficulty,Tinnitus
+ringing buzzing ear noise hearing difficulty,Tinnitus
+ringing buzzing ear noise hearing difficulty,Tinnitus
+ringing buzzing ear noise hearing difficulty,Tinnitus
+ringing buzzing ear noise hearing difficulty,Tinnitus
+weight loss fear gaining weight distorted body image,Anorexia Nervosa
+weight loss fear gaining weight distorted body image,Anorexia Nervosa
+weight loss fear gaining weight distorted body image,Anorexia Nervosa
+weight loss fear gaining weight distorted body image,Anorexia Nervosa
+weight loss fear gaining weight distorted body image,Anorexia Nervosa
+binge eating vomiting laxative use swollen cheeks,Bulimia Nervosa
+binge eating vomiting laxative use swollen cheeks,Bulimia Nervosa
+binge eating vomiting laxative use swollen cheeks,Bulimia Nervosa
+binge eating vomiting laxative use swollen cheeks,Bulimia Nervosa
+binge eating vomiting laxative use swollen cheeks,Bulimia Nervosa
+sadness loss of interest fatigue sleep changes appetite changes,Depression
+sadness loss of interest fatigue sleep changes appetite changes,Depression
+sadness loss of interest fatigue sleep changes appetite changes,Depression
+sadness loss of interest fatigue sleep changes appetite changes,Depression
+sadness loss of interest fatigue sleep changes appetite changes,Depression
+excessive worry restlessness rapid heartbeat trembling,Anxiety Disorder
+excessive worry restlessness rapid heartbeat trembling,Anxiety Disorder
+excessive worry restlessness rapid heartbeat trembling,Anxiety Disorder
+excessive worry restlessness rapid heartbeat trembling,Anxiety Disorder
+excessive worry restlessness rapid heartbeat trembling,Anxiety Disorder
+mood swings mania depression sleep issues irritability,Bipolar Disorder
+mood swings mania depression sleep issues irritability,Bipolar Disorder
+mood swings mania depression sleep issues irritability,Bipolar Disorder
+mood swings mania depression sleep issues irritability,Bipolar Disorder
+mood swings mania depression sleep issues irritability,Bipolar Disorder
+hallucinations delusions social withdrawal disorganized speech,Schizophrenia
+hallucinations delusions social withdrawal disorganized speech,Schizophrenia
+hallucinations delusions social withdrawal disorganized speech,Schizophrenia
+hallucinations delusions social withdrawal disorganized speech,Schizophrenia
+hallucinations delusions social withdrawal disorganized speech,Schizophrenia
+nightmares flashbacks anxiety avoidance hypervigilance,PTSD
+nightmares flashbacks anxiety avoidance hypervigilance,PTSD
+nightmares flashbacks anxiety avoidance hypervigilance,PTSD
+nightmares flashbacks anxiety avoidance hypervigilance,PTSD
+nightmares flashbacks anxiety avoidance hypervigilance,PTSD
+intrusive thoughts repetitive behaviors anxiety distress,OCD
+intrusive thoughts repetitive behaviors anxiety distress,OCD
+intrusive thoughts repetitive behaviors anxiety distress,OCD
+intrusive thoughts repetitive behaviors anxiety distress,OCD
+intrusive thoughts repetitive behaviors anxiety distress,OCD
+social difficulty repetitive behaviors sensory issues,Autism Spectrum Disorder
+social difficulty repetitive behaviors sensory issues,Autism Spectrum Disorder
+social difficulty repetitive behaviors sensory issues,Autism Spectrum Disorder
+social difficulty repetitive behaviors sensory issues,Autism Spectrum Disorder
+social difficulty repetitive behaviors sensory issues,Autism Spectrum Disorder
+painful blisters itching burning on skin or mucosa,Herpes Simplex
+painful blisters itching burning on skin or mucosa,Herpes Simplex
+painful blisters itching burning on skin or mucosa,Herpes Simplex
+painful blisters itching burning on skin or mucosa,Herpes Simplex
+painful blisters itching burning on skin or mucosa,Herpes Simplex
+genital warts itching burning abnormal discharge,HPV Infection
+genital warts itching burning abnormal discharge,HPV Infection
+genital warts itching burning abnormal discharge,HPV Infection
+genital warts itching burning abnormal discharge,HPV Infection
+genital warts itching burning abnormal discharge,HPV Infection
+fever fatigue muscle weakness paralysis stiffness,Polio
+fever fatigue muscle weakness paralysis stiffness,Polio
+fever fatigue muscle weakness paralysis stiffness,Polio
+fever fatigue muscle weakness paralysis stiffness,Polio
+fever fatigue muscle weakness paralysis stiffness,Polio
+fever headache stiff neck rash confusion,Meningococcal Disease
+fever headache stiff neck rash confusion,Meningococcal Disease
+fever headache stiff neck rash confusion,Meningococcal Disease
+fever headache stiff neck rash confusion,Meningococcal Disease
+fever headache stiff neck rash confusion,Meningococcal Disease
+sore throat rash fever strawberry tongue,Scarlet Fever
+sore throat rash fever strawberry tongue,Scarlet Fever
+sore throat rash fever strawberry tongue,Scarlet Fever
+sore throat rash fever strawberry tongue,Scarlet Fever
+sore throat rash fever strawberry tongue,Scarlet Fever
+joint pain fever rash heart murmur fatigue,Rheumatic Fever
+joint pain fever rash heart murmur fatigue,Rheumatic Fever
+joint pain fever rash heart murmur fatigue,Rheumatic Fever
+joint pain fever rash heart murmur fatigue,Rheumatic Fever
+joint pain fever rash heart murmur fatigue,Rheumatic Fever
+fever rash swollen lymph nodes red eyes swollen lips,Kawasaki Disease
+fever rash swollen lymph nodes red eyes swollen lips,Kawasaki Disease
+fever rash swollen lymph nodes red eyes swollen lips,Kawasaki Disease
+fever rash swollen lymph nodes red eyes swollen lips,Kawasaki Disease
+fever rash swollen lymph nodes red eyes swollen lips,Kawasaki Disease
+weakness tingling numbness difficulty walking,Guillain-Barre Syndrome
+weakness tingling numbness difficulty walking,Guillain-Barre Syndrome
+weakness tingling numbness difficulty walking,Guillain-Barre Syndrome
+weakness tingling numbness difficulty walking,Guillain-Barre Syndrome
+weakness tingling numbness difficulty walking,Guillain-Barre Syndrome
+cough thick mucus lung infections poor weight gain,Cystic Fibrosis
+cough thick mucus lung infections poor weight gain,Cystic Fibrosis
+cough thick mucus lung infections poor weight gain,Cystic Fibrosis
+cough thick mucus lung infections poor weight gain,Cystic Fibrosis
+cough thick mucus lung infections poor weight gain,Cystic Fibrosis
+wheezing cough difficulty breathing fever poor feeding,Bronchiolitis
+wheezing cough difficulty breathing fever poor feeding,Bronchiolitis
+wheezing cough difficulty breathing fever poor feeding,Bronchiolitis
+wheezing cough difficulty breathing fever poor feeding,Bronchiolitis
+wheezing cough difficulty breathing fever poor feeding,Bronchiolitis
+ear pain itching discharge swelling tenderness,Otitis Externa
+ear pain itching discharge swelling tenderness,Otitis Externa
+ear pain itching discharge swelling tenderness,Otitis Externa
+ear pain itching discharge swelling tenderness,Otitis Externa
+ear pain itching discharge swelling tenderness,Otitis Externa
+abdominal pain nausea vomiting fever loss of appetite,Appendicitis
+abdominal pain nausea vomiting fever loss of appetite,Appendicitis
+abdominal pain nausea vomiting fever loss of appetite,Appendicitis
+abdominal pain nausea vomiting fever loss of appetite,Appendicitis
+abdominal pain nausea vomiting fever loss of appetite,Appendicitis
+abdominal pain fever constipation diarrhea nausea,Diverticulitis
+abdominal pain fever constipation diarrhea nausea,Diverticulitis
+abdominal pain fever constipation diarrhea nausea,Diverticulitis
+abdominal pain fever constipation diarrhea nausea,Diverticulitis
+abdominal pain fever constipation diarrhea nausea,Diverticulitis
+rectal pain itching bleeding during bowel movements,Hemorrhoids
+rectal pain itching bleeding during bowel movements,Hemorrhoids
+rectal pain itching bleeding during bowel movements,Hemorrhoids
+rectal pain itching bleeding during bowel movements,Hemorrhoids
+rectal pain itching bleeding during bowel movements,Hemorrhoids
